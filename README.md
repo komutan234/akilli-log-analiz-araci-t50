@@ -6,6 +6,8 @@
 `akilli-log-analiz-araci-t50` projesi için modüler bileşenler, güvenlik/sınır kontrolleri ve doğrulama adımları tek depoda birleştirilmiştir.
 
 ## Üretilen Dosyalar
+- `README.md`
+- `core_engine.py`
 - `thermal_guard.py`
 
 ## Küme Ekip Rolleri (10-Node)
